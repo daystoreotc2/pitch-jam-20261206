@@ -1,0 +1,4 @@
+Rulebreaker Acres
+A farming game where the rules of the farm are rewritten every morning, so the crop you mastered yesterday betrays you today.
+In the first 30 seconds you read today's rule card, plant one seed, and watch it grow sideways, backwards, or into something else entirely.
+Each dawn deals a new rule — gravity, seasons, even which way time flows — and your farm, your tools and your high score reset around it, so no two mornings play alike and yesterday's best trick is today's trap.
